@@ -2,6 +2,23 @@
 
 Every version, newest first. Each one links to its full notes.
 
+## Blockshot 0.6.0: swap a person in a clip, edit any frame, and everything is free (2026-11-11)
+
+- Everything is free for everyone
+- New: swap a person in a clip
+- New: an Edit this frame row on every frame
+- New: six film Looks, three take modes, takes that end on a chosen picture
+- New: a Tools page (Captioner, Media Shrinker, Prompt Studio) and an end card for the cut
+
+[Full notes for 0.6.0](https://github.com/stableyogiofficial/Blockshot/releases/tag/v0.6.0)
+
+## Blockshot 0.5.2
+
+- New: Blockshot for Mac (test version)
+- Fixed: the "port is busy" message on Linux and Mac
+
+(An early test build. It has no release page.)
+
 ## Blockshot 0.5.1 — the normal start works again, and a first Linux version (2026-10-15)
 
 - Fixed: the normal start did nothing
