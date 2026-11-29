@@ -10,7 +10,7 @@ With **Pro** on, every shot becomes a short video, the eyes check every picture 
 misses, and one button runs the whole thing overnight and cuts the film. Pro switches on with the
 Blockshot key from your Stable Yogi account page — one setup file for everyone.
 
-> **Early test (0.6.0).** It is early and it changes often. Please break it and tell me:
+> **Early test (0.6.1).** It is early and it changes often. Please break it and tell me:
 > your Stable Yogi account page (Settings → API, the Blockshot card) · the Discord · or open an issue here.
 
 ## Download
@@ -19,9 +19,9 @@ Get your file from the **Releases** page on the right:
 
 | File | What it is |
 |---|---|
-| `Blockshot-Setup-0.6.0.exe` | installs per user into `%LOCALAPPDATA%\Blockshot`, no admin, touches nothing else |
-| `Blockshot-0.6.0-portable.zip` | unzip anywhere, double-click `Blockshot.cmd` |
-| `Blockshot-0.6.0-linux-x64.tar.gz` | Linux, 64-bit (tested on Ubuntu 24.04): `tar -xzf` it, run `./Blockshot/blockshot.sh`, install ffmpeg. No tray icon and no built-in Writer on Linux yet |
+| `Blockshot-Setup-0.6.1.exe` | installs per user into `%LOCALAPPDATA%\Blockshot`, no admin, touches nothing else |
+| `Blockshot-0.6.1-portable.zip` | unzip anywhere, double-click `Blockshot.cmd` |
+| `Blockshot-0.6.1-linux-x64.tar.gz` | Linux, 64-bit (tested on Ubuntu 24.04): `tar -xzf` it, run `./Blockshot/blockshot.sh`, install ffmpeg. No tray icon and no built-in Writer on Linux yet |
 
 Each file has a `.sha256` next to it. The setup is not code-signed, so Windows shows its SmartScreen
 box once: **More info → Run anyway.**

@@ -2,6 +2,13 @@
 
 Every version, newest first. Each one links to its full notes.
 
+## Blockshot 0.6.1: model downloads work again (2026-11-29)
+
+- Fixed: "size mismatch" when downloading model files
+- Fixed: the missing "Refresh the list" button
+
+[Full notes for 0.6.1](https://github.com/stableyogiofficial/Blockshot/releases/tag/v0.6.1)
+
 ## Blockshot 0.6.0: swap a person in a clip, edit any frame, and everything is free (2026-11-11)
 
 - Everything is free for everyone
