@@ -7,7 +7,7 @@ for a news card once a day, and you can switch that off; downloads and the Pro c
 ask for them.)
 
 With **Pro** on, every shot becomes a short video, the eyes check every picture and take and redraw the
-misses, and one button runs the whole thing overnight and cuts the film. Pro switches on with the
+misses, and one button runs the whole thing overnight and cuts the video. Pro switches on with the
 Blockshot key from your Stable Yogi account page — one setup file for everyone.
 
 > **Early test (0.7.0).** It is early and it changes often. Please break it and tell me:
@@ -32,11 +32,11 @@ What changed in each version: [CHANGELOG.md](CHANGELOG.md).
 Detail upscale for it, and a helper that tells you when a shot's words and its seconds do not match. All
 three, step by step: <https://forgebun.com/go/bs_film>
 
-## The first film, and the example inside
+## The first video, and the example inside
 
 "Marry Me, Maybe" (75 s) was written, drawn, rolled and cut inside Blockshot from one line of idea and twelve
 lines of script. The same board ships inside the app: click **Open the example board** and look at every part,
-film included. How it was made, step by step: the lessons on the portal (the **Lessons** button in the app).
+video included. How it was made, step by step: the lessons on the portal (the **Lessons** button in the app).
 
 Every picture and video the app makes is written without the maker's data: no prompt, no model names, no seeds
 inside a file you share.
@@ -79,10 +79,10 @@ inside a file you share.
 - **Upscale:** Fast (NVIDIA RTX, about 3 minutes for a 40 s take) or Detail (SeedVR2, slower, draws real
   detail). Long takes are done in short overlapping pieces, so nothing jumps.
 - **The eyes:** a vision model scores every picture and take and redraws the misses.
-- **Cut:** the takes joined into one film, with a song under it if you want one, and every cut
+- **Cut:** the takes joined into one video, with a song under it if you want one, and every cut
   landing on the beat of that song.
-- **Overnight:** one button, wake up to a film.
-- **Hand it to Claude:** an MCP server so Claude Code, Claude Desktop or a local model runs the board for
+- **Overnight:** one button, wake up to a video.
+- **Hand it to an AI assistant:** an MCP server so Claude Code, Claude Desktop or a local model runs the board for
   you (`claude mcp add blockshot -- "%LOCALAPPDATA%\Blockshot\python\python.exe" -m blockshot.agent.mcp`).
 - The Video pack links.
 
@@ -103,7 +103,7 @@ The engine is a plain local API, documented live at `http://127.0.0.1:7150/v1/do
 ## Learn it
 
 - Seven short lessons, in the order you use the app: https://forgebun.com/go/bs_learn
-- What is new in 0.5.0, and how the first film was made: https://forgebun.com/go/bs_film
+- What is new in 0.5.0, and how the first video was made: https://forgebun.com/go/bs_film
 
 ## Feedback
 
