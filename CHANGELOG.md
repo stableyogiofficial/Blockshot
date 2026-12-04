@@ -2,10 +2,29 @@
 
 Every version, newest first. Each one links to its full notes.
 
+## Blockshot 0.7.0: Drama Episodes and Control of Every Shot (2026-12-04)
+
+- New: Drama episodes
+- New: Control of every shot
+- New: People, places and sound
+- New: Your own setup
+- New: Tools
+- Free to use, with your key
+- Also in this version
+
+[Full notes for 0.7.0](https://github.com/stableyogiofficial/Blockshot/releases/tag/v0.7.0)
+
+## Blockshot 0.6.2
+
+- New: Stop buttons
+- New: "Where are my files"
+- Also in this version
+
+(An early test build. It has no release page.)
+
 ## Blockshot 0.6.1: model downloads work again (2026-11-29)
 
-- Fixed: "size mismatch" when downloading model files
-- Fixed: the missing "Refresh the list" button
+- What is new
 
 [Full notes for 0.6.1](https://github.com/stableyogiofficial/Blockshot/releases/tag/v0.6.1)
 
@@ -97,7 +116,6 @@ Every version, newest first. Each one links to its full notes.
 
 ## Blockshot 0.2.1 (2026-09-05)
 
-- The launch window: any Blockshot key switches Pro on
 - News: a card under the top bar when there is something to tell
 - Free cuts end on a "Made with Blockshot" card
 - The example board is now the showcase film "Marry Me, Maybe"
